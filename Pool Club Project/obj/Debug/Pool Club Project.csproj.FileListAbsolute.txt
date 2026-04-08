@@ -1,0 +1,14 @@
+C:\Users\hp\Videos\Icecream Screen Recorder\Pool Club Project\Pool Club Project\bin\Debug\Pool Club Project.exe.config
+C:\Users\hp\Videos\Icecream Screen Recorder\Pool Club Project\Pool Club Project\bin\Debug\Pool Club Project.exe
+C:\Users\hp\Videos\Icecream Screen Recorder\Pool Club Project\Pool Club Project\bin\Debug\Pool Club Project.pdb
+C:\Users\hp\Videos\Icecream Screen Recorder\Pool Club Project\Pool Club Project\obj\Debug\Pool Club Project.csproj.AssemblyReference.cache
+C:\Users\hp\Videos\Icecream Screen Recorder\Pool Club Project\Pool Club Project\obj\Debug\Pool Club Project.csproj.SuggestedBindingRedirects.cache
+C:\Users\hp\Videos\Icecream Screen Recorder\Pool Club Project\Pool Club Project\obj\Debug\Pool_Club_Project.ctrPoolTable.resources
+C:\Users\hp\Videos\Icecream Screen Recorder\Pool Club Project\Pool Club Project\obj\Debug\Pool_Club_Project.Properties.Resources.resources
+C:\Users\hp\Videos\Icecream Screen Recorder\Pool Club Project\Pool Club Project\obj\Debug\Pool Club Project.csproj.GenerateResource.cache
+C:\Users\hp\Videos\Icecream Screen Recorder\Pool Club Project\Pool Club Project\obj\Debug\Pool Club Project.csproj.CoreCompileInputs.cache
+C:\Users\hp\Videos\Icecream Screen Recorder\Pool Club Project\Pool Club Project\obj\Debug\Pool Club Project.exe
+C:\Users\hp\Videos\Icecream Screen Recorder\Pool Club Project\Pool Club Project\obj\Debug\Pool Club Project.pdb
+C:\Users\hp\Videos\Icecream Screen Recorder\Pool Club Project\Pool Club Project\obj\Debug\Pool_Club_Project.Main.resources
+C:\Users\hp\Videos\Icecream Screen Recorder\Pool Club Project\Pool Club Project\obj\Debug\Pool_Club_Project.frmSetupTable.resources
+C:\Users\hp\Videos\Icecream Screen Recorder\Pool Club Project\Pool Club Project\obj\Debug\Pool_Club_Project.frmCheckout.resources
